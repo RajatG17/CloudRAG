@@ -1,0 +1,1 @@
+{"VisibilityTimeout":"1080","RedrivePolicy":"{\"deadLetterTargetArn\":\"arn:aws:sqs:ap-south-1:032844082636:cloudrag-ingestion-dlq-dev\",\"maxReceiveCount\":5}"}
